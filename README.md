@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 03/12/2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,38 +11,33 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+1.Open Autodesk Fusion 360, create a new design and select Create Sketch on the XY plane.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2.Draw a vertical line along the Y-axis to form the main side profile.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+3.Use the Arc tool to draw the curved top portion with a diameter of 2.113.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4.Draw the inner curved line and maintain a thickness of 0.148.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+5.Draw the vertical line on the right side and set the horizontal distance to 0.123.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+6.Use the Line tool to draw the bottom slanting line.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+7.Set the bottom horizontal dimension to 1.24.
 
-7.Use extrude option to convert 3D model from sketch
+8.Set the overall bottom horizontal dimension to 1.366.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+9.Set the bottom thickness to 0.148.
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+10.Use the Dimension tool (D) to check all measurements and click Finish Sketch.
 
-## INPUT:
+<img width="722" height="627" alt="image" src="https://github.com/user-attachments/assets/ae3ebbad-c05a-46d2-bb48-11d3aa3e1087" />
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
 
+<img width="567" height="647" alt="image" src="https://github.com/user-attachments/assets/9c7064b4-4040-4b5f-8a24-86199e7934b9" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
